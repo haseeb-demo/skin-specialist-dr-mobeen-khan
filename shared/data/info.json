@@ -1,0 +1,208 @@
+{
+  "longitude": 73.0813151,
+  "input_id": "1fb29e24-c04e-4eef-accf-5ee2da625595",
+  "link": "https://www.google.com/maps/place/SKIN+SPECIALIST-DR+MOBEEN+KHAN/data=!4m7!3m6!1s0x38dfbf8162a7353d:0xab185cb4b724cfc7!8m2!3d33.7224445!4d73.0813151!16s%2Fg%2F11d_78wpr2!19sChIJPTWnYoG_3zgRx88kt7RcGKs?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "12328705911163244487",
+  "title": "SKIN SPECIALIST-DR MOBEEN KHAN",
+  "categories": [
+    "Skin care clinic"
+  ],
+  "category": "Skin care clinic",
+  "address": "SALEEM PLAZA, Back of executive passport office, BLUE, opp. OGDCL Building, AREA G 6/2 Blue Area, Islamabad, 44000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "5–8:30 PM"
+    ],
+    "Monday": [
+      "11:30 AM–8:30 PM"
+    ],
+    "Saturday": [
+      "11:30 AM–8:30 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "11:30 AM–8:30 PM"
+    ],
+    "Tuesday": [
+      "11:30 AM–8:30 PM"
+    ],
+    "Wednesday": [
+      "11:30 AM–8:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 51 2274009",
+  "plus_code": "P3CJ+XG Islamabad, Pakistan",
+  "review_count": 123,
+  "review_rating": 4.8,
+  "reviews_per_rating": {
+    "1": 6,
+    "2": 0,
+    "3": 0,
+    "4": 6,
+    "5": 111
+  },
+  "latitude": 33.7224445,
+  "longtitude": 73.0813151,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJqaVK_vmbtOt4u-Dik8WeSeziDYkANdNDL5CYofAVz6jyhzxNSdDSfn5ZK_ecEDejJnglBC1CPapy91lp1ScIi3y-bw_b8jrXhitpfpXeXr2-Wh-MAyR8WNQ4ptseV_0IdzU=w519-h240-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbf8162a7353d:0xab185cb4b724cfc7",
+  "street_view_url": "",
+  "place_id": "ChIJPTWnYoG_3zgRx88kt7RcGKs",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "102774799749663809376",
+    "name": "SKIN SPECIALIST-DR MOBEEN KHAN (Owner)",
+    "link": "https://www.google.com/maps/contrib/102774799749663809376"
+  },
+  "complete_address": {
+    "borough": "AREA G 6/2 Blue Area",
+    "street": "SALEEM PLAZA, Back of executive passport office, BLUE, opp. OGDCL Building",
+    "city": "Islamabad",
+    "postal_code": "44000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Babar Akhtar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXgqt4lIiuI8mp-Ezm7U4qSSKbEEw29zzglOjp9YVuR_onoujnl=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had a consultation with Dr. Muhammad Mubeen Khan today, and it was an excellent experience. He was very kind, humble, and professional throughout the visit. He listened attentively to all my concerns, performed a thorough examination, explained the diagnosis clearly, and prescribed the appropriate treatment. His compassionate approach and expertise made me feel comfortable and confident in his care. I highly recommend Dr. Muhammad Mubeen Khan to anyone looking for a knowledgeable and caring dermatologist.",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGcmNGWkpTV3h0Y1hneE9HTnpkSGRTVFUxZmRGRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101630360114672277367/reviews?hl=en-US",
+      "posted_at_unix_micros": 1782582759292543,
+      "updated_at_unix_micros": 1782582759292543,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a consultation with Dr. Muhammad Mubeen Khan today, and it was an excellent experience. He was very kind, humble, and professional throughout the visit. He listened attentively to all my concerns, performed a thorough examination, explained the diagnosis clearly, and prescribed the appropriate treatment. His compassionate approach and expertise made me feel comfortable and confident in his care. I highly recommend Dr. Muhammad Mubeen Khan to anyone looking for a knowledgeable and caring dermatologist.",
+      "text_translated": "",
+      "reply_text_original": "Thank you ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1783971610000000,
+      "reply_updated_at_unix_micros": 1783971610000000,
+      "published_at": "2026-06-27T17:52:39.292543Z"
+    },
+    {
+      "Name": "Kaleem Ullah Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJL-Yl8JmyXAD1HCkPB9RXnWyIB1Jl8Ylc9RN3yI2YENetKmaKE=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "The doctor is excellent, attitude is quite good and hear to the patient. Highly recommend. The only correction is to the fees, online it is showing 1500 - 2000 but charging 2500.",
+      "Images": null,
+      "When": "3 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wWk9USTNhRlJwUW1kV2EwcEVXaTExTkdWTVFWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/114033174793548251367/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795854407727750,
+      "updated_at_unix_micros": 1795854676418830,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The doctor is excellent, attitude is quite good and hear to the patient. Highly recommend. The only correction is to the fees, online it is showing 1500 - 2000 but charging 2500.",
+      "text_translated": "",
+      "published_at": "2026-11-28T08:26:47.72775Z"
+    },
+    {
+      "Name": "Hassan Gillani",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXWzY9ClIMSKhUq03t-RKB4-Sc3jB5cwSRjyQZIJ0Niw3T1aHuCxg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I first came to Dr.Mobeen in 2001 and since then I have found him to be truly THE BEST dermatologist in Islamabad. Most competent and intelligent. He immediately gets to the core of the ailment and endeavors to treat the issue on permanant basis with least expensive medication. Patient satisfaction is guaranteed at his clinic.",
+      "Images": null,
+      "When": "7 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSYVdXTklYMnhDU1dseFJrSTFXbDlWUTBKR1RtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106467487145101920194/reviews?hl=en-US",
+      "posted_at_unix_micros": 1779308682522399,
+      "updated_at_unix_micros": 1779308682522399,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I first came to Dr.Mobeen in 2001 and since then I have found him to be truly THE BEST dermatologist in Islamabad. Most competent and intelligent. He immediately gets to the core of the ailment and endeavors to treat the issue on permanant basis with least expensive medication. Patient satisfaction is guaranteed at his clinic.",
+      "text_translated": "",
+      "published_at": "2026-05-20T20:24:42.522399Z"
+    },
+    {
+      "Name": "Salman Riaz",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLQTpHpe8_yyWPe2cblG4Nwn86ZI47oAgFTOnRexh117_wKslM=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Dr. Mobeen is one of the best doctors in his field. He is humble, attentive, and genuinely cares about his patients. He listens carefully and provides personalized treatment. For the last 15–20 years, I have always recommended him to others for any skin-related issue because he is one of the best dermatologists in Islamabad.",
+      "Images": null,
+      "When": "7 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GUFdHaGFaR1JaWWtobVNWaHlXalJ5YkdwRWVYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104153215010750587907/reviews?hl=en-US",
+      "posted_at_unix_micros": 1779183271881355,
+      "updated_at_unix_micros": 1779183271881355,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Dr. Mobeen is one of the best doctors in his field. He is humble, attentive, and genuinely cares about his patients. He listens carefully and provides personalized treatment. For the last 15–20 years, I have always recommended him to others for any skin-related issue because he is one of the best dermatologists in Islamabad.",
+      "text_translated": "",
+      "published_at": "2026-05-19T09:34:31.881355Z"
+    },
+    {
+      "Name": "Abdullah Zafar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKPSw2RSbRoefdRiveOWUkDB9ytnQgFqEgoV3Kow9a9db6b8A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "No doubt, Dr. Mobeen Khan is exceptional. His expertise, compassion, and professionalism are outstanding. He provided personalized care and treatment, demonstrating genuine concern for his patients. He is not only an excellent doctor but also a noble and humble human being. I highly recommend him.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204eWNVaDRVM05SY0VaTVpVRjJPSGhyUTNweVZHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114198721067235492601/reviews?hl=en-US",
+      "posted_at_unix_micros": 1761762534645779,
+      "updated_at_unix_micros": 1761762534645779,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "No doubt, Dr. Mobeen Khan is exceptional. His expertise, compassion, and professionalism are outstanding. He provided personalized care and treatment, demonstrating genuine concern for his patients. He is not only an excellent doctor but also a noble and humble human being. I highly recommend him.",
+      "text_translated": "",
+      "reply_text_original": "THANK You ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1761850831000000,
+      "reply_updated_at_unix_micros": 1761850831000000,
+      "published_at": "2025-10-29T18:28:54.645779Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
